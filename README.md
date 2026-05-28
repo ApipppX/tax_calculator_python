@@ -13,7 +13,7 @@ Sangat cocok digunakan sebagai modul tambahan untuk pengembangan sistem *Point o
 - 🛡️ **Penanganan Error (Error Handling):** Dilengkapi sistem perlindungan dari *crash* akibat salah ketik (misal: otomatis mengonversi tanda koma menjadi titik pada input persentase).
 
 ## 📸 Tangkapan Layar Aplikasi
-*(Ganti teks ini dengan menaruh gambar screenshot aplikasimu di sini, format: `![Screenshot](screenshot.png)`)*
+![Tampilan Kalkulator Pajak](screenshot.png)
 
 ## 🛠️ Prasyarat & Instalasi
 
